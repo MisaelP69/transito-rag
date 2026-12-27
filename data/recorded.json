@@ -1,0 +1,38 @@
+{
+ "¿Cuánto es la multa por usar el celular manejando?": {
+  "text": "La multa por usar sistemas móviles de comunicación o teléfonos al conducir es de quince (15) salarios mínimos legales diarios vigentes (SMLDV) (art. 131, C.38). Esta sanción aplica al conductor y/o propietario de un vehículo automotor (art. 131, C.38). Se exceptúa de esta infracción el uso de dispositivos con accesorios o equipos auxiliares que permitan tener las manos libres (art. 131, C.38).",
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-27",
+  "searches": [
+   "celular telefonia movil conducir multa"
+  ],
+  "warnings": [],
+  "cited": [
+   "art-131-C.38"
+  ]
+ },
+ "¿Puedo parquear encima del andén?": {
+  "text": "No, no está permitido parquear encima del andén (art. 76). Está prohibido estacionar sobre andenes, zonas verdes o zonas de espacio público destinadas para peatones (art. 76).",
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-27",
+  "searches": [
+   "estacionar andeaen andenes peatones"
+  ],
+  "warnings": [],
+  "cited": [
+   "art-76-1"
+  ]
+ },
+ "¿Qué distancia debo dejar al adelantar a un ciclista?": {
+  "text": "Todo conductor de vehículo automotor deberá realizar el adelantamiento de un ciclista a una distancia no menor de un metro con cincuenta centímetros (1.50 metros) del mismo (art. 60).",
+  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-27",
+  "searches": [
+   "ciclista adelantar distancia"
+  ],
+  "warnings": [],
+  "cited": [
+   "art-60"
+  ]
+ }
+}
