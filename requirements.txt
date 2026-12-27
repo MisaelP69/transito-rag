@@ -1,0 +1,6 @@
+anthropic>=2.25
+numpy
+requests
+scikit-learn
+snowballstemmer
+streamlit>=1.40
